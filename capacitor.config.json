@@ -1,0 +1,8 @@
+{
+  "appId": "com.kier.assistantai",
+  "appName": "Kier Assistant Ai",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
